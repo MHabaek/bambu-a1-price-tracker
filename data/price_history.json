@@ -1,0 +1,1132 @@
+{
+  "target_inr": 42000.0,
+  "checks": [
+    {
+      "checked_at_utc": "2026-12-05T08:04:14+00:00",
+      "best_store": "Ideal 3D",
+      "best_price_inr": 45999.0,
+      "alerts": [],
+      "stores": [
+        {
+          "store": "Robocraze",
+          "url": "https://robocraze.com/products/bambu-lab-a1-combo-3d-printer",
+          "price_inr": null,
+          "mrp_inr": null,
+          "in_stock": null,
+          "status": "http_429"
+        },
+        {
+          "store": "Ideal 3D",
+          "url": "https://ideal3d.in/products/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 45999.0,
+          "mrp_inr": 48999.0,
+          "in_stock": true,
+          "status": "ok"
+        },
+        {
+          "store": "3idea Technology",
+          "url": "https://www.3idea.in/product-detail/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 45999.0,
+          "mrp_inr": null,
+          "in_stock": true,
+          "status": "ok"
+        }
+      ]
+    },
+    {
+      "checked_at_utc": "2026-12-05T08:05:07+00:00",
+      "best_store": "Robocraze",
+      "best_price_inr": 45999.0,
+      "alerts": [],
+      "stores": [
+        {
+          "store": "Robocraze",
+          "url": "https://robocraze.com/products/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 45999.0,
+          "mrp_inr": 54999.0,
+          "in_stock": true,
+          "status": "ok"
+        },
+        {
+          "store": "Ideal 3D",
+          "url": "https://ideal3d.in/products/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 45999.0,
+          "mrp_inr": 48999.0,
+          "in_stock": true,
+          "status": "ok"
+        },
+        {
+          "store": "3idea Technology",
+          "url": "https://www.3idea.in/product-detail/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 45999.0,
+          "mrp_inr": null,
+          "in_stock": true,
+          "status": "ok"
+        }
+      ]
+    },
+    {
+      "checked_at_utc": "2026-12-05T08:13:49+00:00",
+      "best_store": "Robocraze",
+      "best_price_inr": 45999.0,
+      "alerts": [],
+      "notify_status": {},
+      "stores": [
+        {
+          "store": "Robocraze",
+          "url": "https://robocraze.com/products/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 45999.0,
+          "mrp_inr": 54999.0,
+          "in_stock": true,
+          "status": "ok"
+        },
+        {
+          "store": "Ideal 3D",
+          "url": "https://ideal3d.in/products/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 45999.0,
+          "mrp_inr": 48999.0,
+          "in_stock": true,
+          "status": "ok"
+        },
+        {
+          "store": "3idea Technology",
+          "url": "https://www.3idea.in/product-detail/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 45999.0,
+          "mrp_inr": null,
+          "in_stock": true,
+          "status": "ok"
+        }
+      ]
+    },
+    {
+      "checked_at_utc": "2026-12-05T08:15:43+00:00",
+      "best_store": "Robocraze",
+      "best_price_inr": 45999.0,
+      "alerts": [],
+      "notify_status": {},
+      "stores": [
+        {
+          "store": "Robocraze",
+          "url": "https://robocraze.com/products/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 45999.0,
+          "mrp_inr": 54999.0,
+          "in_stock": true,
+          "status": "ok"
+        },
+        {
+          "store": "Ideal 3D",
+          "url": "https://ideal3d.in/products/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 45999.0,
+          "mrp_inr": 48999.0,
+          "in_stock": true,
+          "status": "ok"
+        },
+        {
+          "store": "3idea Technology",
+          "url": "https://www.3idea.in/product-detail/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 45999.0,
+          "mrp_inr": null,
+          "in_stock": true,
+          "status": "ok"
+        },
+        {
+          "store": "Protomont Technologies",
+          "url": "https://protomont.com/bambu-lab-a1-combo-3d-printer-high-speed-multicolor/",
+          "price_inr": 45999.0,
+          "mrp_inr": null,
+          "in_stock": true,
+          "status": "ok"
+        }
+      ]
+    },
+    {
+      "checked_at_utc": "2026-12-05T08:37:46+00:00",
+      "best_store": "Robocraze",
+      "best_price_inr": 45999.0,
+      "alerts": [],
+      "notify_status": {},
+      "stores": [
+        {
+          "store": "Robocraze",
+          "url": "https://robocraze.com/products/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 45999.0,
+          "mrp_inr": 54999.0,
+          "in_stock": true,
+          "status": "ok"
+        },
+        {
+          "store": "Ideal 3D",
+          "url": "https://ideal3d.in/products/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 45999.0,
+          "mrp_inr": 48999.0,
+          "in_stock": true,
+          "status": "ok"
+        },
+        {
+          "store": "3idea Technology",
+          "url": "https://www.3idea.in/product-detail/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 45999.0,
+          "mrp_inr": null,
+          "in_stock": true,
+          "status": "ok"
+        },
+        {
+          "store": "Protomont Technologies",
+          "url": "https://protomont.com/bambu-lab-a1-combo-3d-printer-high-speed-multicolor/",
+          "price_inr": 45999.0,
+          "mrp_inr": null,
+          "in_stock": true,
+          "status": "ok"
+        }
+      ]
+    },
+    {
+      "checked_at_utc": "2026-12-05T10:16:17+00:00",
+      "best_store": "Robocraze",
+      "best_price_inr": 45999.0,
+      "alerts": [],
+      "notify_status": {},
+      "stores": [
+        {
+          "store": "Robocraze",
+          "url": "https://robocraze.com/products/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 45999.0,
+          "mrp_inr": 54999.0,
+          "in_stock": true,
+          "status": "ok"
+        },
+        {
+          "store": "Ideal 3D",
+          "url": "https://ideal3d.in/products/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 45999.0,
+          "mrp_inr": 48999.0,
+          "in_stock": true,
+          "status": "ok"
+        },
+        {
+          "store": "3idea Technology",
+          "url": "https://www.3idea.in/product-detail/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 45999.0,
+          "mrp_inr": null,
+          "in_stock": true,
+          "status": "ok"
+        },
+        {
+          "store": "Protomont Technologies",
+          "url": "https://protomont.com/bambu-lab-a1-combo-3d-printer-high-speed-multicolor/",
+          "price_inr": 45999.0,
+          "mrp_inr": null,
+          "in_stock": true,
+          "status": "ok"
+        }
+      ]
+    },
+    {
+      "checked_at_utc": "2026-12-05T10:37:38+00:00",
+      "best_store": "Robocraze",
+      "best_price_inr": 45999.0,
+      "alerts": [],
+      "notify_status": {},
+      "stores": [
+        {
+          "store": "Robocraze",
+          "url": "https://robocraze.com/products/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 45999.0,
+          "mrp_inr": 54999.0,
+          "in_stock": true,
+          "status": "ok"
+        },
+        {
+          "store": "Ideal 3D",
+          "url": "https://ideal3d.in/products/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 45999.0,
+          "mrp_inr": 48999.0,
+          "in_stock": true,
+          "status": "ok"
+        },
+        {
+          "store": "3idea Technology",
+          "url": "https://www.3idea.in/product-detail/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 45999.0,
+          "mrp_inr": null,
+          "in_stock": true,
+          "status": "ok"
+        },
+        {
+          "store": "Protomont Technologies",
+          "url": "https://protomont.com/bambu-lab-a1-combo-3d-printer-high-speed-multicolor/",
+          "price_inr": 45999.0,
+          "mrp_inr": null,
+          "in_stock": true,
+          "status": "ok"
+        }
+      ]
+    },
+    {
+      "checked_at_utc": "2026-12-05T12:17:16+00:00",
+      "best_store": "Robocraze",
+      "best_price_inr": 45999.0,
+      "alerts": [],
+      "notify_status": {},
+      "stores": [
+        {
+          "store": "Robocraze",
+          "url": "https://robocraze.com/products/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 45999.0,
+          "mrp_inr": 54999.0,
+          "in_stock": true,
+          "status": "ok"
+        },
+        {
+          "store": "Ideal 3D",
+          "url": "https://ideal3d.in/products/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 45999.0,
+          "mrp_inr": 48999.0,
+          "in_stock": true,
+          "status": "ok"
+        },
+        {
+          "store": "3idea Technology",
+          "url": "https://www.3idea.in/product-detail/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 45999.0,
+          "mrp_inr": null,
+          "in_stock": true,
+          "status": "ok"
+        },
+        {
+          "store": "Protomont Technologies",
+          "url": "https://protomont.com/bambu-lab-a1-combo-3d-printer-high-speed-multicolor/",
+          "price_inr": 45999.0,
+          "mrp_inr": null,
+          "in_stock": true,
+          "status": "ok"
+        }
+      ]
+    },
+    {
+      "checked_at_utc": "2026-12-05T14:19:20+00:00",
+      "best_store": "Robocraze",
+      "best_price_inr": 45999.0,
+      "alerts": [],
+      "notify_status": {},
+      "stores": [
+        {
+          "store": "Robocraze",
+          "url": "https://robocraze.com/products/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 45999.0,
+          "mrp_inr": 54999.0,
+          "in_stock": true,
+          "status": "ok"
+        },
+        {
+          "store": "Ideal 3D",
+          "url": "https://ideal3d.in/products/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 45999.0,
+          "mrp_inr": 48999.0,
+          "in_stock": true,
+          "status": "ok"
+        },
+        {
+          "store": "3idea Technology",
+          "url": "https://www.3idea.in/product-detail/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 45999.0,
+          "mrp_inr": null,
+          "in_stock": true,
+          "status": "ok"
+        },
+        {
+          "store": "Protomont Technologies",
+          "url": "https://protomont.com/bambu-lab-a1-combo-3d-printer-high-speed-multicolor/",
+          "price_inr": 45999.0,
+          "mrp_inr": null,
+          "in_stock": true,
+          "status": "ok"
+        }
+      ]
+    },
+    {
+      "checked_at_utc": "2026-12-05T15:14:40+00:00",
+      "best_store": "Robocraze",
+      "best_price_inr": 45999.0,
+      "alerts": [],
+      "notify_status": {},
+      "stores": [
+        {
+          "store": "Robocraze",
+          "url": "https://robocraze.com/products/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 45999.0,
+          "mrp_inr": 54999.0,
+          "in_stock": true,
+          "status": "ok"
+        },
+        {
+          "store": "Ideal 3D",
+          "url": "https://ideal3d.in/products/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 45999.0,
+          "mrp_inr": 48999.0,
+          "in_stock": true,
+          "status": "ok"
+        },
+        {
+          "store": "3idea Technology",
+          "url": "https://www.3idea.in/product-detail/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 45999.0,
+          "mrp_inr": null,
+          "in_stock": true,
+          "status": "ok"
+        },
+        {
+          "store": "Protomont Technologies",
+          "url": "https://protomont.com/bambu-lab-a1-combo-3d-printer-high-speed-multicolor/",
+          "price_inr": 45999.0,
+          "mrp_inr": null,
+          "in_stock": true,
+          "status": "ok"
+        }
+      ]
+    },
+    {
+      "checked_at_utc": "2026-12-05T16:27:22+00:00",
+      "best_store": "Robocraze",
+      "best_price_inr": 45999.0,
+      "alerts": [],
+      "notify_status": {},
+      "stores": [
+        {
+          "store": "Robocraze",
+          "url": "https://robocraze.com/products/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 45999.0,
+          "mrp_inr": 54999.0,
+          "in_stock": true,
+          "status": "ok"
+        },
+        {
+          "store": "Ideal 3D",
+          "url": "https://ideal3d.in/products/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 45999.0,
+          "mrp_inr": 48999.0,
+          "in_stock": true,
+          "status": "ok"
+        },
+        {
+          "store": "3idea Technology",
+          "url": "https://www.3idea.in/product-detail/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 45999.0,
+          "mrp_inr": null,
+          "in_stock": true,
+          "status": "ok"
+        },
+        {
+          "store": "Protomont Technologies",
+          "url": "https://protomont.com/bambu-lab-a1-combo-3d-printer-high-speed-multicolor/",
+          "price_inr": 45999.0,
+          "mrp_inr": null,
+          "in_stock": true,
+          "status": "ok"
+        }
+      ]
+    },
+    {
+      "checked_at_utc": "2026-12-06T11:44:13+00:00",
+      "best_store": "Robocraze",
+      "best_price_inr": 45999.0,
+      "alerts": [],
+      "notify_status": {},
+      "stores": [
+        {
+          "store": "Robocraze",
+          "url": "https://robocraze.com/products/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 45999.0,
+          "mrp_inr": 54999.0,
+          "in_stock": true,
+          "status": "ok"
+        },
+        {
+          "store": "Ideal 3D",
+          "url": "https://ideal3d.in/products/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 45999.0,
+          "mrp_inr": 48999.0,
+          "in_stock": true,
+          "status": "ok"
+        },
+        {
+          "store": "3idea Technology",
+          "url": "https://www.3idea.in/product-detail/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 45999.0,
+          "mrp_inr": null,
+          "in_stock": true,
+          "status": "ok"
+        },
+        {
+          "store": "Protomont Technologies",
+          "url": "https://protomont.com/bambu-lab-a1-combo-3d-printer-high-speed-multicolor/",
+          "price_inr": 45999.0,
+          "mrp_inr": null,
+          "in_stock": true,
+          "status": "ok"
+        }
+      ]
+    },
+    {
+      "checked_at_utc": "2026-12-06T13:44:52+00:00",
+      "best_store": "Robocraze",
+      "best_price_inr": 45999.0,
+      "alerts": [],
+      "notify_status": {},
+      "stores": [
+        {
+          "store": "Robocraze",
+          "url": "https://robocraze.com/products/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 45999.0,
+          "mrp_inr": 54999.0,
+          "in_stock": true,
+          "status": "ok"
+        },
+        {
+          "store": "Ideal 3D",
+          "url": "https://ideal3d.in/products/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 45999.0,
+          "mrp_inr": 48999.0,
+          "in_stock": true,
+          "status": "ok"
+        },
+        {
+          "store": "3idea Technology",
+          "url": "https://www.3idea.in/product-detail/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 45999.0,
+          "mrp_inr": null,
+          "in_stock": true,
+          "status": "ok"
+        },
+        {
+          "store": "Protomont Technologies",
+          "url": "https://protomont.com/bambu-lab-a1-combo-3d-printer-high-speed-multicolor/",
+          "price_inr": 45999.0,
+          "mrp_inr": null,
+          "in_stock": true,
+          "status": "ok"
+        }
+      ]
+    },
+    {
+      "checked_at_utc": "2026-12-06T14:49:06+00:00",
+      "best_store": "Robocraze",
+      "best_price_inr": 45999.0,
+      "alerts": [],
+      "notify_status": {},
+      "stores": [
+        {
+          "store": "Robocraze",
+          "url": "https://robocraze.com/products/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 45999.0,
+          "mrp_inr": 54999.0,
+          "in_stock": true,
+          "status": "ok"
+        },
+        {
+          "store": "Ideal 3D",
+          "url": "https://ideal3d.in/products/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 45999.0,
+          "mrp_inr": 48999.0,
+          "in_stock": true,
+          "status": "ok"
+        },
+        {
+          "store": "3idea Technology",
+          "url": "https://www.3idea.in/product-detail/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 45999.0,
+          "mrp_inr": null,
+          "in_stock": true,
+          "status": "ok"
+        },
+        {
+          "store": "Protomont Technologies",
+          "url": "https://protomont.com/bambu-lab-a1-combo-3d-printer-high-speed-multicolor/",
+          "price_inr": 45999.0,
+          "mrp_inr": null,
+          "in_stock": true,
+          "status": "ok"
+        }
+      ]
+    },
+    {
+      "checked_at_utc": "2026-12-06T15:39:44+00:00",
+      "best_store": "Robocraze",
+      "best_price_inr": 45999.0,
+      "alerts": [],
+      "notify_status": {},
+      "stores": [
+        {
+          "store": "Robocraze",
+          "url": "https://robocraze.com/products/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 45999.0,
+          "mrp_inr": 54999.0,
+          "in_stock": true,
+          "status": "ok"
+        },
+        {
+          "store": "Ideal 3D",
+          "url": "https://ideal3d.in/products/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 45999.0,
+          "mrp_inr": 48999.0,
+          "in_stock": true,
+          "status": "ok"
+        },
+        {
+          "store": "3idea Technology",
+          "url": "https://www.3idea.in/product-detail/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 45999.0,
+          "mrp_inr": null,
+          "in_stock": true,
+          "status": "ok"
+        },
+        {
+          "store": "Protomont Technologies",
+          "url": "https://protomont.com/bambu-lab-a1-combo-3d-printer-high-speed-multicolor/",
+          "price_inr": 45999.0,
+          "mrp_inr": null,
+          "in_stock": true,
+          "status": "ok"
+        }
+      ]
+    },
+    {
+      "checked_at_utc": "2026-12-06T15:46:52+00:00",
+      "best_store": "Robocraze",
+      "best_price_inr": 45999.0,
+      "alerts": [],
+      "notify_status": {},
+      "stores": [
+        {
+          "store": "Robocraze",
+          "url": "https://robocraze.com/products/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 45999.0,
+          "mrp_inr": 54999.0,
+          "in_stock": true,
+          "status": "ok"
+        },
+        {
+          "store": "Ideal 3D",
+          "url": "https://ideal3d.in/products/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 45999.0,
+          "mrp_inr": 48999.0,
+          "in_stock": true,
+          "status": "ok"
+        },
+        {
+          "store": "3idea Technology",
+          "url": "https://www.3idea.in/product-detail/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 45999.0,
+          "mrp_inr": null,
+          "in_stock": true,
+          "status": "ok"
+        },
+        {
+          "store": "Protomont Technologies",
+          "url": "https://protomont.com/bambu-lab-a1-combo-3d-printer-high-speed-multicolor/",
+          "price_inr": 45999.0,
+          "mrp_inr": null,
+          "in_stock": true,
+          "status": "ok"
+        }
+      ]
+    },
+    {
+      "checked_at_utc": "2026-12-06T17:39:48+00:00",
+      "best_store": "Robocraze",
+      "best_price_inr": 45999.0,
+      "alerts": [],
+      "notify_status": {},
+      "stores": [
+        {
+          "store": "Robocraze",
+          "url": "https://robocraze.com/products/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 45999.0,
+          "mrp_inr": 54999.0,
+          "in_stock": true,
+          "status": "ok"
+        },
+        {
+          "store": "Ideal 3D",
+          "url": "https://ideal3d.in/products/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 45999.0,
+          "mrp_inr": 48999.0,
+          "in_stock": true,
+          "status": "ok"
+        },
+        {
+          "store": "3idea Technology",
+          "url": "https://www.3idea.in/product-detail/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 45999.0,
+          "mrp_inr": null,
+          "in_stock": true,
+          "status": "ok"
+        },
+        {
+          "store": "Protomont Technologies",
+          "url": "https://protomont.com/bambu-lab-a1-combo-3d-printer-high-speed-multicolor/",
+          "price_inr": 45999.0,
+          "mrp_inr": null,
+          "in_stock": true,
+          "status": "ok"
+        }
+      ]
+    },
+    {
+      "checked_at_utc": "2026-12-06T17:48:58+00:00",
+      "best_store": "Robocraze",
+      "best_price_inr": 45999.0,
+      "alerts": [],
+      "notify_status": {},
+      "stores": [
+        {
+          "store": "Robocraze",
+          "url": "https://robocraze.com/products/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 45999.0,
+          "mrp_inr": 54999.0,
+          "in_stock": true,
+          "status": "ok"
+        },
+        {
+          "store": "Ideal 3D",
+          "url": "https://ideal3d.in/products/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 45999.0,
+          "mrp_inr": 48999.0,
+          "in_stock": true,
+          "status": "ok"
+        },
+        {
+          "store": "3idea Technology",
+          "url": "https://www.3idea.in/product-detail/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 45999.0,
+          "mrp_inr": null,
+          "in_stock": true,
+          "status": "ok"
+        },
+        {
+          "store": "Protomont Technologies",
+          "url": "https://protomont.com/bambu-lab-a1-combo-3d-printer-high-speed-multicolor/",
+          "price_inr": 45999.0,
+          "mrp_inr": null,
+          "in_stock": true,
+          "status": "ok"
+        }
+      ]
+    },
+    {
+      "checked_at_utc": "2026-12-07T07:43:47+00:00",
+      "best_store": "Robocraze",
+      "best_price_inr": 45999.0,
+      "alerts": [],
+      "notify_status": {},
+      "stores": [
+        {
+          "store": "Robocraze",
+          "url": "https://robocraze.com/products/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 45999.0,
+          "mrp_inr": 54999.0,
+          "in_stock": true,
+          "status": "ok"
+        },
+        {
+          "store": "Ideal 3D",
+          "url": "https://ideal3d.in/products/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 45999.0,
+          "mrp_inr": 48999.0,
+          "in_stock": true,
+          "status": "ok"
+        },
+        {
+          "store": "3idea Technology",
+          "url": "https://www.3idea.in/product-detail/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 45999.0,
+          "mrp_inr": null,
+          "in_stock": true,
+          "status": "ok"
+        },
+        {
+          "store": "Protomont Technologies",
+          "url": "https://protomont.com/bambu-lab-a1-combo-3d-printer-high-speed-multicolor/",
+          "price_inr": 45999.0,
+          "mrp_inr": null,
+          "in_stock": true,
+          "status": "ok"
+        }
+      ]
+    },
+    {
+      "checked_at_utc": "2026-12-07T08:33:33+00:00",
+      "best_store": "Robocraze",
+      "best_price_inr": 45999.0,
+      "alerts": [],
+      "notify_status": {},
+      "stores": [
+        {
+          "store": "Robocraze",
+          "url": "https://robocraze.com/products/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 45999.0,
+          "mrp_inr": 54999.0,
+          "in_stock": true,
+          "status": "ok"
+        },
+        {
+          "store": "Ideal 3D",
+          "url": "https://ideal3d.in/products/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 45999.0,
+          "mrp_inr": 48999.0,
+          "in_stock": true,
+          "status": "ok"
+        },
+        {
+          "store": "3idea Technology",
+          "url": "https://www.3idea.in/product-detail/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 45999.0,
+          "mrp_inr": null,
+          "in_stock": true,
+          "status": "ok"
+        },
+        {
+          "store": "Protomont Technologies",
+          "url": "https://protomont.com/bambu-lab-a1-combo-3d-printer-high-speed-multicolor/",
+          "price_inr": 45999.0,
+          "mrp_inr": null,
+          "in_stock": true,
+          "status": "ok"
+        }
+      ]
+    },
+    {
+      "checked_at_utc": "2026-12-07T13:21:41+00:00",
+      "best_store": "Robocraze",
+      "best_price_inr": 45999.0,
+      "alerts": [],
+      "notify_status": {},
+      "stores": [
+        {
+          "store": "Robocraze",
+          "url": "https://robocraze.com/products/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 45999.0,
+          "mrp_inr": 54999.0,
+          "in_stock": true,
+          "status": "ok"
+        },
+        {
+          "store": "Ideal 3D",
+          "url": "https://ideal3d.in/products/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 45999.0,
+          "mrp_inr": 48999.0,
+          "in_stock": true,
+          "status": "ok"
+        },
+        {
+          "store": "3idea Technology",
+          "url": "https://www.3idea.in/product-detail/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 45999.0,
+          "mrp_inr": null,
+          "in_stock": true,
+          "status": "ok"
+        },
+        {
+          "store": "Protomont Technologies",
+          "url": "https://protomont.com/bambu-lab-a1-combo-3d-printer-high-speed-multicolor/",
+          "price_inr": 45999.0,
+          "mrp_inr": null,
+          "in_stock": true,
+          "status": "ok"
+        }
+      ]
+    },
+    {
+      "checked_at_utc": "2026-12-07T15:23:33+00:00",
+      "best_store": "Robocraze",
+      "best_price_inr": 45999.0,
+      "alerts": [],
+      "notify_status": {},
+      "stores": [
+        {
+          "store": "Robocraze",
+          "url": "https://robocraze.com/products/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 45999.0,
+          "mrp_inr": 54999.0,
+          "in_stock": true,
+          "status": "ok"
+        },
+        {
+          "store": "Ideal 3D",
+          "url": "https://ideal3d.in/products/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 45999.0,
+          "mrp_inr": 48999.0,
+          "in_stock": true,
+          "status": "ok"
+        },
+        {
+          "store": "3idea Technology",
+          "url": "https://www.3idea.in/product-detail/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 45999.0,
+          "mrp_inr": null,
+          "in_stock": true,
+          "status": "ok"
+        },
+        {
+          "store": "Protomont Technologies",
+          "url": "https://protomont.com/bambu-lab-a1-combo-3d-printer-high-speed-multicolor/",
+          "price_inr": 45999.0,
+          "mrp_inr": null,
+          "in_stock": true,
+          "status": "ok"
+        }
+      ]
+    },
+    {
+      "checked_at_utc": "2026-12-07T16:53:52+00:00",
+      "best_store": "Robocraze",
+      "best_price_inr": 45999.0,
+      "alerts": [],
+      "notify_status": {},
+      "stores": [
+        {
+          "store": "Robocraze",
+          "url": "https://robocraze.com/products/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 45999.0,
+          "mrp_inr": 54999.0,
+          "in_stock": true,
+          "status": "ok"
+        },
+        {
+          "store": "Ideal 3D",
+          "url": "https://ideal3d.in/products/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 45999.0,
+          "mrp_inr": 48999.0,
+          "in_stock": true,
+          "status": "ok"
+        },
+        {
+          "store": "3idea Technology",
+          "url": "https://www.3idea.in/product-detail/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 45999.0,
+          "mrp_inr": null,
+          "in_stock": true,
+          "status": "ok"
+        },
+        {
+          "store": "Protomont Technologies",
+          "url": "https://protomont.com/bambu-lab-a1-combo-3d-printer-high-speed-multicolor/",
+          "price_inr": 45999.0,
+          "mrp_inr": null,
+          "in_stock": true,
+          "status": "ok"
+        }
+      ]
+    },
+    {
+      "checked_at_utc": "2026-12-08T07:02:03+00:00",
+      "best_store": "Ideal 3D",
+      "best_price_inr": 45999.0,
+      "alerts": [],
+      "notify_status": {},
+      "stores": [
+        {
+          "store": "Robocraze",
+          "url": "https://robocraze.com/products/bambu-lab-a1-combo-3d-printer",
+          "price_inr": null,
+          "mrp_inr": null,
+          "in_stock": null,
+          "status": "not_found"
+        },
+        {
+          "store": "Ideal 3D",
+          "url": "https://ideal3d.in/products/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 45999.0,
+          "mrp_inr": 48999.0,
+          "in_stock": true,
+          "status": "ok"
+        },
+        {
+          "store": "3idea Technology",
+          "url": "https://www.3idea.in/product-detail/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 45999.0,
+          "mrp_inr": null,
+          "in_stock": true,
+          "status": "ok"
+        },
+        {
+          "store": "Protomont Technologies",
+          "url": "https://protomont.com/bambu-lab-a1-combo-3d-printer-high-speed-multicolor/",
+          "price_inr": 45999.0,
+          "mrp_inr": null,
+          "in_stock": true,
+          "status": "ok"
+        }
+      ]
+    },
+    {
+      "checked_at_utc": "2026-12-08T08:59:55+00:00",
+      "best_store": "Ideal 3D",
+      "best_price_inr": 45999.0,
+      "alerts": [],
+      "notify_status": {},
+      "stores": [
+        {
+          "store": "Robocraze",
+          "url": "https://robocraze.com/products/bambu-lab-a1-combo-3d-printer",
+          "price_inr": null,
+          "mrp_inr": null,
+          "in_stock": null,
+          "status": "not_found"
+        },
+        {
+          "store": "Ideal 3D",
+          "url": "https://ideal3d.in/products/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 45999.0,
+          "mrp_inr": 48999.0,
+          "in_stock": true,
+          "status": "ok"
+        },
+        {
+          "store": "3idea Technology",
+          "url": "https://www.3idea.in/product-detail/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 45999.0,
+          "mrp_inr": null,
+          "in_stock": true,
+          "status": "ok"
+        },
+        {
+          "store": "Protomont Technologies",
+          "url": "https://protomont.com/bambu-lab-a1-combo-3d-printer-high-speed-multicolor/",
+          "price_inr": 45999.0,
+          "mrp_inr": null,
+          "in_stock": true,
+          "status": "ok"
+        }
+      ]
+    },
+    {
+      "checked_at_utc": "2026-12-08T09:01:32+00:00",
+      "best_store": "Robocraze",
+      "best_price_inr": 45999.0,
+      "alerts": [
+        "OUT_OF_STOCK: Robocraze (https://robocraze.com/products/bambu-lab-a1-combo-3d-printer)"
+      ],
+      "notify_status": {
+        "alerts_log": "written",
+        "desktop": "sent"
+      },
+      "stores": [
+        {
+          "store": "Robocraze",
+          "url": "https://robocraze.com/products/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 45999.0,
+          "mrp_inr": 54999.0,
+          "in_stock": false,
+          "status": "ok"
+        },
+        {
+          "store": "Ideal 3D",
+          "url": "https://ideal3d.in/products/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 45999.0,
+          "mrp_inr": 48999.0,
+          "in_stock": true,
+          "status": "ok"
+        },
+        {
+          "store": "3idea Technology",
+          "url": "https://www.3idea.in/product-detail/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 45999.0,
+          "mrp_inr": null,
+          "in_stock": true,
+          "status": "ok"
+        },
+        {
+          "store": "Protomont Technologies",
+          "url": "https://protomont.com/bambu-lab-a1-combo-3d-printer-high-speed-multicolor/",
+          "price_inr": 45999.0,
+          "mrp_inr": null,
+          "in_stock": true,
+          "status": "ok"
+        }
+      ]
+    },
+    {
+      "checked_at_utc": "2026-12-08T09:02:04+00:00",
+      "best_store": "Ideal 3D",
+      "best_price_inr": 45999.0,
+      "alerts": [],
+      "notify_status": {},
+      "stores": [
+        {
+          "store": "Robocraze",
+          "url": "https://robocraze.com/products/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 45999.0,
+          "mrp_inr": 54999.0,
+          "in_stock": false,
+          "status": "ok"
+        },
+        {
+          "store": "Ideal 3D",
+          "url": "https://ideal3d.in/products/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 45999.0,
+          "mrp_inr": 48999.0,
+          "in_stock": true,
+          "status": "ok"
+        },
+        {
+          "store": "3idea Technology",
+          "url": "https://www.3idea.in/product-detail/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 45999.0,
+          "mrp_inr": null,
+          "in_stock": true,
+          "status": "ok"
+        },
+        {
+          "store": "Protomont Technologies",
+          "url": "https://protomont.com/bambu-lab-a1-combo-3d-printer-high-speed-multicolor/",
+          "price_inr": 45999.0,
+          "mrp_inr": null,
+          "in_stock": true,
+          "status": "ok"
+        }
+      ]
+    },
+    {
+      "checked_at_utc": "2026-12-08T09:04:30+00:00",
+      "best_store": "Ideal 3D",
+      "best_price_inr": 45999.0,
+      "alerts": [],
+      "notify_status": {},
+      "stores": [
+        {
+          "store": "Robocraze",
+          "url": "https://robocraze.com/products/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 45999.0,
+          "mrp_inr": 54999.0,
+          "in_stock": false,
+          "status": "ok"
+        },
+        {
+          "store": "Ideal 3D",
+          "url": "https://ideal3d.in/products/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 45999.0,
+          "mrp_inr": 48999.0,
+          "in_stock": true,
+          "status": "ok"
+        },
+        {
+          "store": "3idea Technology",
+          "url": "https://www.3idea.in/product-detail/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 45999.0,
+          "mrp_inr": null,
+          "in_stock": true,
+          "status": "ok"
+        },
+        {
+          "store": "Protomont Technologies",
+          "url": "https://protomont.com/bambu-lab-a1-combo-3d-printer-high-speed-multicolor/",
+          "price_inr": 45999.0,
+          "mrp_inr": null,
+          "in_stock": true,
+          "status": "ok"
+        }
+      ]
+    }
+  ]
+}

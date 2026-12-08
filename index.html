@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bambu Lab A1 Combo — India Live Price &amp; Stock Tracker</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <div>
+        <span class="eyebrow">24/7 Automated GitHub Actions Monitor</span>
+        <h1>Bambu Lab A1 Combo — India Price Tracker</h1>
+        <p class="subtitle">
+          Tracks authorized Indian dealers every 2 hours (w/ AMS Lite) — built to catch
+          <strong>₹38,999–₹42,000</strong> sales without running an AI agent or local PC.
+        </p>
+      </div>
+      <div class="header-actions">
+        <button id="refreshBtn" class="btn-primary" type="button">Refresh Live Data</button>
+        <span id="statusBadge" class="status-pill">Loading…</span>
+      </div>
+    </header>
+
+    <section class="kpi-grid" aria-label="Summary metrics">
+      <article class="kpi-card accent">
+        <div class="kpi-label">Best In-Stock Price</div>
+        <div id="kpiBestPrice" class="kpi-value">—</div>
+        <div id="kpiBestStore" class="kpi-note">Checking dealers…</div>
+      </article>
+      <article class="kpi-card">
+        <div class="kpi-label">Sale Alert Target</div>
+        <div id="kpiTargetPrice" class="kpi-value">₹42,000</div>
+        <div id="kpiTargetGap" class="kpi-note">Triggers push alert when met</div>
+      </article>
+      <article class="kpi-card">
+        <div class="kpi-label">Dealers In Stock</div>
+        <div id="kpiStockCount" class="kpi-value">—</div>
+        <div class="kpi-note">Across 4 tracked storefronts</div>
+      </article>
+      <article class="kpi-card">
+        <div class="kpi-label">Last Checked (IST)</div>
+        <div id="kpiLastChecked" class="kpi-value kpi-sm">—</div>
+        <div id="kpiCheckCount" class="kpi-note">0 logged runs</div>
+      </article>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head">
+        <h2>Authorized Indian Dealers</h2>
+        <span class="muted">Direct storefront links &amp; live inventory</span>
+      </div>
+      <div id="dealerGrid" class="dealer-grid"></div>
+    </section>
+
+    <div class="two-col">
+      <section class="panel">
+        <div class="panel-head">
+          <h2>Best In-Stock Price History</h2>
+          <span class="muted">INR vs ₹42,000 target line</span>
+        </div>
+        <div id="chartWrap" class="chart-wrap"></div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-head">
+          <h2>Price &amp; Stock Alerts</h2>
+          <span class="muted">Price drops, spikes &amp; stock shifts</span>
+        </div>
+        <div id="alertsWrap" class="alerts-wrap"></div>
+      </section>
+    </div>
+
+    <section class="panel">
+      <div class="panel-head">
+        <h2>Recent Check Snapshots</h2>
+        <span class="muted">Latest 10 runs recorded by GitHub Actions</span>
+      </div>
+      <div class="table-scroll">
+        <table class="history-table">
+          <thead>
+            <tr>
+              <th>Time (IST)</th>
+              <th>Best In-Stock</th>
+              <th>Robocraze</th>
+              <th>Ideal 3D</th>
+              <th>3idea</th>
+              <th>Protomont</th>
+            </tr>
+          </thead>
+          <tbody id="historyBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel setup-card">
+      <h2>24/7 Phone Push Notifications (Free via ntfy)</h2>
+      <p>
+        Receive instant alerts on your phone whenever any dealer drops price or changes stock—even when your PC is powered off:
+      </p>
+      <ol>
+        <li>Install the free <strong>ntfy</strong> app (Android / iOS) and subscribe to a private topic name.</li>
+        <li>In GitHub repo <strong>Settings → Secrets and variables → Actions</strong>, add secret <code>NTFY_TOPIC</code> with your topic name.</li>
+        <li>GitHub Actions runs every 2 hours (or click <strong>Actions → Run workflow</strong> anytime).</li>
+      </ol>
+    </section>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
