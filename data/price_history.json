@@ -2157,6 +2157,57 @@
           "status": "ok"
         }
       ]
+    },
+    {
+      "checked_at_utc": "2026-12-19T11:47:03+00:00",
+      "best_store": "Robocraze",
+      "best_price_inr": 38999.0,
+      "alerts": [
+        "PRICE_DROP: Robocraze moved from \u20b945,999 -> \u20b938,999 (https://robocraze.com/products/bambu-lab-a1-combo-3d-printer)",
+        "TARGET_HIT: Robocraze is \u20b938,999 (<= \u20b942,000) (https://robocraze.com/products/bambu-lab-a1-combo-3d-printer)",
+        "PRICE_DROP: Ideal 3D moved from \u20b945,999 -> \u20b938,999 (https://ideal3d.in/products/bambu-lab-a1-combo-3d-printer)",
+        "TARGET_HIT: Ideal 3D is \u20b938,999 (<= \u20b942,000) (https://ideal3d.in/products/bambu-lab-a1-combo-3d-printer)",
+        "PRICE_DROP: 3idea Technology moved from \u20b945,999 -> \u20b938,999 (https://www.3idea.in/product-detail/bambu-lab-a1-combo-3d-printer)",
+        "TARGET_HIT: 3idea Technology is \u20b938,999 (<= \u20b942,000) (https://www.3idea.in/product-detail/bambu-lab-a1-combo-3d-printer)"
+      ],
+      "notify_status": {
+        "alerts_log": "written",
+        "ntfy": "sent"
+      },
+      "stores": [
+        {
+          "store": "Robocraze",
+          "url": "https://robocraze.com/products/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 38999.0,
+          "mrp_inr": 54999.0,
+          "in_stock": true,
+          "status": "ok"
+        },
+        {
+          "store": "Ideal 3D",
+          "url": "https://ideal3d.in/products/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 38999.0,
+          "mrp_inr": 48999.0,
+          "in_stock": true,
+          "status": "ok"
+        },
+        {
+          "store": "3idea Technology",
+          "url": "https://www.3idea.in/product-detail/bambu-lab-a1-combo-3d-printer",
+          "price_inr": 38999.0,
+          "mrp_inr": null,
+          "in_stock": true,
+          "status": "ok"
+        },
+        {
+          "store": "Protomont Technologies",
+          "url": "https://protomont.com/bambu-lab-a1-combo-3d-printer-high-speed-multicolor/",
+          "price_inr": 45999.0,
+          "mrp_inr": null,
+          "in_stock": true,
+          "status": "ok"
+        }
+      ]
     }
   ]
 }
